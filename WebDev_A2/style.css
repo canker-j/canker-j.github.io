@@ -1,0 +1,400 @@
+.menu-toggle {
+	display:none
+	}
+	
+@media (max-width:800px){
+	.QR {
+		display: none;
+	}
+.menu-toggle {
+        display: block;
+        position: fixed;
+        top: 10px;
+        right: 10px;
+        font-size: 30px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        z-index: 1000;
+    }.menu-toggle {
+        display: block;
+        position: fixed;
+        top: 10px;
+        right: 10px;
+        z-index: 1000;
+    }
+
+    nav ul {
+		z-index: 10;
+        display: none;
+        flex-direction: column;
+        position: fixed;
+        top: 50px;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        padding: 20px;
+    }
+    nav ul.active {
+        display: flex;
+    }
+
+    nav ul li {
+        display: block;
+        padding: 10px;
+    }
+}
+
+.sprite {
+    background-image: url("images/spritesheet.png");
+    background-repeat: no-repeat;
+
+}
+
+
+.kidou {
+    width: 331px;
+	height: 330px;
+    background-position: -1px -1px;	
+}
+
+.plaplap {
+	width:166px;
+	height:94px;
+	background-position: -333px -1px;
+}
+
+
+.h1idk{
+  text-align:center;
+  background: linear-gradient(135deg, #6e8efb, #a777e3);
+  border-radius: 50px; /* Fully rounded edges */
+}
+
+.icon {
+	width: 46px;
+  height: 44px;
+  background-image: url("images/spritesheet.png");;
+}
+
+.item-0079 {
+  
+  background-position: 5px 5px;
+}
+
+body{
+  background-image: url("images/Gunplabg.jpg");/* source is https://www.reddit.com/r/Gunpla/comments/18b4qvs/gunplas_on_white_background/*/
+  background-size:cover;
+  background-position:center top;
+  background-repeat: no-repeat;
+}
+
+.btns{
+	display: flex;
+  justify-content: center;
+
+}
+
+.page1btn {
+  background: linear-gradient(135deg, #6e8efb, #a777e3); /* Gradient fill */
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 28px; /* Internal spacing */
+  border: none; /* Removes default ugly border */
+  border-radius: 50px; /* Fully rounded edges */
+  cursor: pointer; /* Shows hand cursor on hover */
+  box-shadow: 0 4px 15px rgba(110, 142, 251, 0.4); /* Soft glow */
+  transition: all 0.3s ease; /* Smooth hover transition */
+  outline: none;
+}
+
+/* Hover effect */
+.page1btn:hover {
+  background: linear-gradient(135deg, #a777e3, #6e8efb); /* Flips gradient */
+  transform: translateY(-2px); /* Moves up slightly */
+  box-shadow: 0 6px 20px rgba(110, 142, 251, 0.6); /* Stronger glow, idk if its actually stronger i might be delusional like it looks the exact same */
+}
+
+/* Click/Active effect */
+.page1btn:active {
+  transform: translateY(1px); /* Moves down on click */
+  box-shadow: 0 2px 10px rgba(110, 142, 251, 0.4);
+}
+.page2btn {
+  background: linear-gradient(135deg, #6e8efb, #a777e3); /* Gradient fill */
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 28px; /* Internal spacing */
+  border: none; /* Removes default ugly border */
+  border-radius: 50px; /* Fully rounded edges */
+  cursor: pointer; /* Shows hand cursor on hover */
+  box-shadow: 0 4px 15px rgba(110, 142, 251, 0.4); /* Soft glow */
+  transition: all 0.3s ease; /* Smooth hover transition */
+  outline: none;
+}
+
+/* Hover effect */
+.page2btn:hover {
+  background: linear-gradient(135deg, #a777e3, #6e8efb); /* Flips gradient */
+  transform: translateY(-2px); /* Moves up slightly */
+  box-shadow: 0 6px 20px rgba(110, 142, 251, 0.6); /* Stronger glow, idk if its actually stronger i might be delusional like it looks the exact same */
+}
+
+/* Click/Active effect */
+.page2btn:active {
+  transform: translateY(1px); /* Moves down on click */
+  box-shadow: 0 2px 10px rgba(110, 142, 251, 0.4);
+}
+.buildbtn {
+  background: linear-gradient(135deg, #6e8efb, #a777e3); /* Gradient fill */
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 28px; /* Internal spacing */
+  border: none; /* Removes default ugly border */
+  border-radius: 50px; /* Fully rounded edges */
+  cursor: pointer; /* Shows hand cursor on hover */
+  box-shadow: 0 4px 15px rgba(110, 142, 251, 0.4); /* Soft glow */
+  transition: all 0.3s ease; /* Smooth hover transition */
+  outline: none;
+}
+
+/* Hover effect */
+.buildbtn:hover {
+  background: linear-gradient(135deg, #a777e3, #6e8efb); /* Flips gradient */
+  transform: translateY(-2px); /* Moves up slightly */
+  box-shadow: 0 6px 20px rgba(110, 142, 251, 0.6); /* Stronger glow, idk if its actually stronger i might be delusional like it looks the exact same */
+}
+
+/* Click/Active effect */
+.buildbtn:active {
+  transform: translateY(1px); /* Moves down on click */
+  box-shadow: 0 2px 10px rgba(110, 142, 251, 0.4);
+}
+.page4btn {
+  background: linear-gradient(135deg, #6e8efb, #a777e3); /* Gradient fill */
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 28px; /* Internal spacing */
+  border: none; /* Removes default ugly border */
+  border-radius: 50px; /* Fully rounded edges */
+  cursor: pointer; /* Shows hand cursor on hover */
+  box-shadow: 0 4px 15px rgba(110, 142, 251, 0.4); /* Soft glow */
+  transition: all 0.3s ease; /* Smooth hover transition */
+  outline: none;
+}
+
+/* Hover effect */
+.page4btn:hover {
+  background: linear-gradient(135deg, #a777e3, #6e8efb); /* Flips gradient */
+  transform: translateY(-2px); /* Moves up slightly */
+  box-shadow: 0 6px 20px rgba(110, 142, 251, 0.6); /* Stronger glow, idk if its actually stronger i might be delusional like it looks the exact same */
+}
+
+/* Click/Active effect */
+.page4btn:active {
+  transform: translateY(1px); /* Moves down on click */
+  box-shadow: 0 2px 10px rgba(110, 142, 251, 0.4);
+}
+
+
+/*to unhide menu items*/
+.menuShow{display:block;}
+
+.page{width:98vw;height:100vh;border:2px solid black}
+nav ul li{display:inline;}
+#page1{background-color:rgba(255, 255, 255, 0.6)}
+#page2{background-color:rgba(255, 255, 255, 0.6)}
+#page3{background-color:rgba(0, 41, 255, 0.6)}
+#page4{background-color:rgba(255, 255, 255, 0.6)}
+
+.build {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+}
+
+#Areaidk {
+    position: relative;
+    margin: auto;
+}
+#Areaidk img {
+	position: absolute;
+
+}
+
+
+.head {
+	z-index:4;
+    top: 25px;
+    left: 350px;
+}
+
+.torso {
+	z-index: 3;
+    top: 100px;
+    left: 330px;
+}
+
+.waist {
+	z-index: 2;
+    top: 300px;
+    left: 330px;
+}
+
+.armL {
+	z-index:4;
+    top: 180px;
+    left: 500px;
+}
+
+.armR {
+	z-index:4;
+    top: 180px;
+    left: 200px;
+}
+
+.legL {
+	z-index: 1;
+    top: 475px;
+    left: 400px;
+}
+
+.legR {
+	z-index: 1;
+    top: 475px;
+    left: 335px;
+}
+
+.weapon {
+	z-index:9;
+	top:300px;
+	left: 180px;
+}
+
+.upperb {
+	z-index:1;
+	top: 110px;
+	left: 300px;
+}
+
+.lowerb {
+	z-index:2;
+	top: 325px;
+    left: 340px;
+}
+.complete {
+	top: 100px;
+	left: 400px;
+}
+
+@keyframes headMove {
+	0% {
+		transform: translateY(0);
+	}
+	
+	100% {
+		transform: translateY(80px);
+}
+}
+.headMove {
+    animation: headMove 1s forwards;
+}
+
+@keyframes armRMove {
+	0% {
+		transform: translateX(0);
+	}
+	
+	100% {
+		transform: translateX(80px);
+}
+}
+.armRMove {
+    animation: armRMove 1s forwards;
+}
+
+@keyframes armLMove {
+	0% {
+		transform: translateX(0);
+	}
+	
+	100% {
+		transform: translateX(-60px);
+}
+}
+.armLMove {
+    animation: armLMove 1s forwards;
+}
+
+@keyframes legMove {
+    0% {
+        transform: translateY(0);
+    }
+
+    100% {
+        transform: translateY(-100px);
+    }
+}
+.legMove {
+    animation: legMove 1s forwards;
+}
+
+@keyframes weaponMove {
+	0% {
+		transform: translateX(0);
+	}
+	100% {
+		transform: translateX(100);
+	}
+}
+.weaponMove {
+    animation: weaponMove 1s forwards;
+}
+
+@keyframes lowerbMove {
+    0% {
+        transform: translateY(0);
+    }
+
+    100% {
+        transform: translateY(-100px);
+    }
+}
+.lowerbMove {
+    animation: lowerbMove 1s forwards;
+}
+
+
+/*@keyframes llegframe{
+0%{rotate:0}
+25%{rotate:90deg}
+50%{rotate:180deg}
+100%{rotate:270deg}
+}
+.anim1{animation: llegframe 1s;}*/
+
+.complete{
+display: none;
+}
+.upperb{
+display: none;
+}
+.lowerb{
+display: none;
+}
+
+
+}
+
+
+/*(please complete whatever tf this is lmao)#gameArea { 
+    position: relative;
+    width: 600px;
+    height: 400px;
+}
+
+.piece {
+    position: absolute;
+    transition: all 0.8s ease;
+    cursor: pointer;
+}
+*/
